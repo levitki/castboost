@@ -110,7 +110,7 @@ If you experience issues:
 **Option 1: Copy entire folder**
 ```bash
 # On current Mac
-cd ~/.gemini/antigravity/brain/72825cbd-c7aa-455b-a3ca-60b91aa5a453/
+cd ~/boost/
 zip -r casting_optimization.zip *.sh *.md
 
 # Transfer zip file to new Mac, then unzip and run master_setup.sh
